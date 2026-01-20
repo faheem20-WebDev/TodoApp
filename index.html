@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+</head>
+<body>
+    <h1>Welcome To Our To Do App</h1>
+    <h2>Here you can Save task which you want to do in future</h2>
+    <div class="form">
+      <label for="" class="formcomp">Enter Task</label>
+     <input type="text" name="TaskName" id="taskName" placeholder="Enter the Name of Task...." class="formcomp">
+      <label for="" class="formcomp"> Date and Time</label>
+      <input type="datetime-local" name="TaskName" id="taskdatetime" class="formcomp">
+      <div class="btns">
+      <input type="button" value="Save Task" class="formcomp" id="btn" onclick="savedata()">
+      <input type="button" value="Add New" class="formcomp" id="addnewbtn" onclick="AddNew()">
+      </div>
+      <p id="confirmationpara"></p>
+    </div>
+ <div class="storedtasks">
+ <table>
+    <tr>
+        <th>S.no</th>
+        <th>Task Name</th>
+        <th>Date and Time</th>
+        <th><button>Edit</button></th>
+        <th><button>Delete</button></th>
+    </tr>
+ </table>
+
+
+
+
+
+
+
+
+ </div>
+
+
+
+
+<script src="./script.js"></script>
+</body>
+</html>

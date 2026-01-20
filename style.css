@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+font-family: sans-serif;
+}
+h1{
+    text-align: center;
+    font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: #FF0000;
+background: -webkit-linear-gradient(to right, #FF0000 4%, #FFFF00 11%, #05C1FF 43%, #FFFF00 75%, #FF0000 100%);
+background: -moz-linear-gradient(to right, #FF0000 4%, #FFFF00 11%, #05C1FF 43%, #FFFF00 75%, #FF0000 100%);
+background: linear-gradient(to right, #FF0000 4%, #FFFF00 11%, #05C1FF 43%, #FFFF00 75%, #FF0000 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+}
+h2{
+    text-align: center;
+    font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  background: #121FCF;
+background: -webkit-linear-gradient(to right, #121FCF 0%, #CF1512 100%);
+background: -moz-linear-gradient(to right, #121FCF 0%, #CF1512 100%);
+background: linear-gradient(to right, #121FCF 0%, #CF1512 100%);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+}
+body{
+    background-color: azure;
+    justify-content: center;
+}
+.varela-round-regular {
+  font-family: "Varela Round", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.form{
+    margin-top: 40px;
+    margin:auto;
+  width: 50%;
+  border: 3px solid green;
+  padding: 10px;
+    display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;
+    width: 250px;
+    height:280px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    justify-content: center;
+    /* Using Hex Codes */
+background-color: #1643577d;
+color:rgb(34, 26, 26);
+border-radius: 40px;
+}
+.formcomp{
+    margin-top: 10px;
+}
+#btn{
+    width:100px;
+    height:40px;
+    text-align: center;
+    align-items: center;
+    background-color:rgb(22, 141, 22);
+    color: white;
+    font-weight: bolder;
+    font-size: 18px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+}
+#taskdatetime{
+    height: 70px;
+    border-radius: 20px;
+}
+input[type="text"]{
+    border-radius: 20px;
+height: 40px;
+    padding: 5px 10px; /* Optional: adds space inside the input */
+    box-sizing: border-box; /* Ensures padding/border are included in the 40px height */
+    font-size: 16px;
+}
+input[type="datetime-local"]{
+height: 40px;
+    padding: 5px 10px; /* Optional: adds space inside the input */
+    box-sizing: border-box; /* Ensures padding/border are included in the 40px height */
+    font-size: 16px;
+
+}
+.btns{
+    display: flex;
+    gap: 30px;
+
+}
+#addnewbtn{
+    width:100px;
+    height:40px;
+    text-align: center;
+    align-items: center;
+    background-color:orangered;
+    color: white;
+    font-weight: bolder;
+    font-size: 18px;
+    border-radius: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+
+}
+
+
+
